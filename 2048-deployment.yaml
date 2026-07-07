@@ -14,7 +14,7 @@ spec:
         app: "frontend"
     spec:
       containers:
-      - image: 722678256702.dkr.ecr.ap-south-1.amazonaws.com/arpita12-cicd:1
+      - image: 722678256702.dkr.ecr.ap-south-1.amazonaws.com/arpita12-cicd:2
         imagePullPolicy: Always
         name: "frontend"
         ports:
